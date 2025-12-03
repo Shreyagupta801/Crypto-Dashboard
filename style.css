@@ -1,0 +1,160 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg,rgb(72, 3, 66),rgb(130, 13, 120),rgb(62, 3, 59));
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.logo img{
+    height: 40px;
+    width: 40px;
+    display: flex;
+}
+
+navbar .nav-links{
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+    color: white;
+
+    font-weight: bold;
+    font-size: 18px;
+    align-items: center;
+    height: 60px;
+    background-color: rgba(0, 0, 0, 0.5);
+
+    margin: 0;
+}
+navbar .nav-links li a{
+    text-decoration: none;
+    color: white;
+    padding: 14px 20px;
+    transition: background-color 0.3s, color 0.3s;
+}
+.heading{
+    text-align: center;
+    color: white;
+    margin-top: 20px;
+    margin-top:150px;
+    
+}
+.heading h1{
+    font-size:50px;
+    margin-bottom: 10px;
+    font-weight: lighter;
+
+}
+.search-container{
+    text-align: center;
+    margin-top: 30px;
+
+}
+.search-container input[type="text"]{
+    width: 600px;
+    padding: 8px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+}
+.search-container button{
+    padding: 8px 16px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    background-color: #4CAF50;
+    color: white;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+/* Upper spacing */
+table {
+    margin-top: 40px;
+    width: 95%;
+    margin-left: auto;
+    margin-right: auto;
+
+    border-collapse: collapse;
+    background: rgba(11, 3, 37, 0.05);
+    backdrop-filter: blur(15px);
+
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 0 15px rgba(0, 255, 170, 0.3);
+}
+
+/* Table Heading Style */
+th {
+    background: rgba(0, 255, 150, 0.25);
+    color: #00ffa6;
+    padding: 12px;
+    font-size: 18px;
+    letter-spacing: 1px;
+}
+
+/* Section Headings */
+th[colspan="5"] {
+    font-size: 24px;
+    text-align: left;
+    background: rgba(0, 255, 170, 0.15);
+    padding: 15px;
+}
+
+/* Table Data */
+td {
+    padding: 12px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 16px;
+}
+
+/* Table Row Hover */
+tr:hover td {
+    background: rgba(0, 255, 150, 0.1);
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+/* Special lists inside table */
+ul {
+    margin: 10px 0;
+    padding-left: 20px;
+}
+
+ul li {
+    margin: 6px 0;
+    color: #d0ffd9;
+}
+
+/* Make it rounded (top and bottom) */
+table tr:first-child th {
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+}
+
+table tr:last-child td {
+    border-bottom-left-radius: 12px;
+    border-bottom-right-radius: 12px;
+}
+
+/* Highlight percentage text */
+td:nth-child(4) {
+    font-weight: bold;
+}
+
+td:nth-child(4):contains("↑") {
+    color: #00ff9f;
+}
+
+td:nth-child(4):contains("↓") {
+    color: #ff4e4e;
+}
+
+/* Smooth animation */
+tr, td, th {
+    transition: 0.2s ease-in-out;
+}
+
+
